@@ -1,1 +1,0 @@
-# Terminlar lug'ati

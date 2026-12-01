@@ -1,1 +1,0 @@
-# Loyha indeksi
